@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Undangan Pernikahan - Haikal & Rifda</title>
+  <meta name="description"
+    content="Undangan Pernikahan Digital Kirana Aulia Rahmi & Yoga Pratama. Kami mengundang Anda untuk hadir di hari bahagia kami.">
+  <meta name="theme-color" content="#c4a265">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💒</text></svg>">
+
+  <!-- Google Fonts are loaded via CSS @import -->
+
+  <!-- Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+
+<body>
+
+  <!-- ======================== COVER SCREEN ======================== -->
+  <div class="cover-screen" id="coverScreen">
+    <img src="assets/images/floral_corner_top.jpg" alt="" class="cover-floral-top" aria-hidden="true">
+    <img src="assets/images/floral_corner_top.jpg" alt="" class="cover-floral-top-right" aria-hidden="true">
+    <img src="assets/images/floral_corner_top.jpg" alt="" class="cover-floral-bottom" aria-hidden="true">
+    <img src="assets/images/floral_corner_top.jpg" alt="" class="cover-floral-bottom-left" aria-hidden="true">
+
+    <div class="cover-content">
+      <p class="cover-label">The Wedding Of</p>
+      <h1 class="cover-names">Haikal & Rifda</h1>
+      <p class="cover-date">27 . 03 . 207</p>
+
+      <div class="cover-to">
+        <p>Kepada Yth.</p>
+        <p class="cover-guest-name" id="guestName">Bapak/Ibu/Saudara/i</p>
+      </div>
+
+      <button class="cover-open-btn" id="openInvitation" onclick="openInvitation()">
+        <i class='bx bx-envelope'></i> Buka Undangan
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================== MAIN APP ======================== -->
+  <div class="app-container" id="appContainer">
+
+    <!-- ======== SECTION: OPENING ======== -->
+    <section class="section opening-section" id="opening" data-nav="opening">
+      <div class="section-floral-top">
+        <img src="assets/images/floral_top_border.jpg" alt="" aria-hidden="true">
+      </div>
+
+      <button class="close-btn" onclick="closeCover()" title="Kembali ke cover">
+        <i class='bx bx-x'></i>
+      </button>
+
+      <div class="section-content">
+        <div class="reveal">
+          <p class="opening-subtitle">The Wedding Of</p>
+          <h2 class="opening-title">Haikal & Rifda</h2>
+          <div class="opening-divider"></div>
+          <p class="opening-verse">
+            "Maha Suci Allah yang telah menciptakan segala sesuatu berpasang-pasangan."
+          </p>
+          <p
+            style="font-family: var(--font-serif); font-size: 0.8rem; color: var(--color-text-light); margin-top: 8px; font-style: italic;">
+            — QS. Yasin: 36
+          </p>
+        </div>
+      </div>
+
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-bl" aria-hidden="true">
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-br" aria-hidden="true">
+    </section>
+
+    <!-- ======== SECTION: SALAM ======== -->
+    <section class="section" id="salam" data-nav="salam">
+      <div class="section-floral-top">
+        <img src="assets/images/floral_top_border.jpg" alt="" aria-hidden="true">
+      </div>
+
+      <button class="close-btn" onclick="closeCover()" title="Kembali ke cover">
+        <i class='bx bx-x'></i>
+      </button>
+
+      <div class="section-content">
+        <div class="reveal-scale">
+          <div class="monogram-circle">
+            <span class="monogram-initials">H/R</span>
+            <span class="monogram-date">09 . 07 . 37</span>
+          </div>
+        </div>
+
+        <div class="reveal delay-200">
+          <p class="salam-greeting">Assalamu'alaikum Wr Wb</p>
+        </div>
+
+        <div class="reveal delay-300">
+          <p class="salam-text">
+            Tanpa mengurangi rasa hormat, kami bermaksud mengundang Bapak/Ibu/Saudara/i pada acara resepsi pernikahan
+            kami
+          </p>
+        </div>
+      </div>
+
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-bl" aria-hidden="true">
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-br" aria-hidden="true">
+    </section>
+
+    <!-- ======== SECTION: QUOTES ======== -->
+    <section class="section" id="quotes" data-nav="quotes">
+      <div class="section-floral-top">
+        <img src="assets/images/floral_top_border.jpg" alt="" aria-hidden="true">
+      </div>
+
+      <button class="close-btn" onclick="closeCover()" title="Kembali ke cover">
+        <i class='bx bx-x'></i>
+      </button>
+
+      <div class="section-content">
+        <div class="reveal-scale">
+          <div class="quotes-arch">
+            <img src="assets/images/floral_corner_top.jpg" alt="" class="quotes-arch-floral-tl" aria-hidden="true">
+            <img src="assets/images/floral_corner_top.jpg" alt="" class="quotes-arch-floral-tr" aria-hidden="true">
+
+            <h2 class="quotes-names">Haikal<br>&amp; Rifda</h2>
+            <p class="quotes-source">Surah Ar Raum : 21</p>
+
+            <p class="quotes-text">
+              Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu
+              sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan
+              sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang
+              berpikir.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-bl" aria-hidden="true">
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-br" aria-hidden="true">
+    </section>
+
+    <!-- ======== SECTION: MEMPELAI (Couple) ======== -->
+    <section class="section" id="mempelai" data-nav="mempelai">
+      <div class="section-floral-top">
+        <img src="assets/images/floral_top_border.jpg" alt="" aria-hidden="true">
+      </div>
+
+      <button class="close-btn" onclick="closeCover()" title="Kembali ke cover">
+        <i class='bx bx-x'></i>
+      </button>
+
+      <div class="section-content">
+        <!-- Bride -->
+        <div class="couple-person reveal">
+          <div class="couple-photo-placeholder">
+            <span>H</span>
+          </div>
+          <h3 class="couple-name">Muhamad Haikal Rizaldi S.Kom</h3>
+          <p class="couple-parents">
+            Putra dari Bapak Farhan &<br>
+            Ibu Rahmawati
+          </p>
+        </div>
+
+        <div class="reveal delay-200">
+          <p class="couple-ampersand">&amp;</p>
+        </div>
+
+        <!-- Groom -->
+        <div class="couple-person reveal delay-300">
+          <h3 class="couple-name">Rifda Layna Salsabila S.Pd</h3>
+          <p class="couple-parents">
+            Putra dari Bapak Sudar<br>
+            & Sri Endah Wati
+          </p>
+          <div class="couple-photo-placeholder" style="margin-top: 12px;">
+            <span>R</span>
+          </div>
+        </div>
+      </div>
+
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-bl" aria-hidden="true">
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-br" aria-hidden="true">
+    </section>
+
+    <!-- ======== SECTION: ACARA (Event) ======== -->
+    <section class="section" id="acara" data-nav="acara">
+      <div class="section-floral-top">
+        <img src="assets/images/floral_top_border.jpg" alt="" aria-hidden="true">
+      </div>
+
+      <div class="section-content">
+        <!-- Akad Nikah -->
+        <div class="event-card reveal">
+          <h3 class="event-title">Akad Nikah</h3>
+          <p class="event-detail">
+            Sabtu, 27 Maret 2027<br>
+            Pukul 07:00 Pagi<br>
+            Jl. Pandean IV No. 08 RT 02<br>
+            Desa Pandean, Kecamatan Rembang
+          </p>
+        </div>
+
+        <!-- Ngunduh Mantu -->
+        <div class="event-card reveal delay-200">
+          <h3 class="event-title">Ngunduh Mantu</h3>
+          <p class="event-detail">
+            Sabtu, 27 Maret 2027<br>
+            Pukul 03.00 Sore<br>
+            Jl. Pandean IV No. 08 RT 02<br>
+            Desa Pandean, Kecamatan Rembang
+          </p>
+        </div>
+
+        <!-- Countdown -->
+        <div class="reveal delay-300">
+          <div class="countdown" id="countdown">
+            <div class="countdown-item">
+              <span class="countdown-value" id="countDays">0</span>
+              <span class="countdown-label">Hari</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-value" id="countHours">0</span>
+              <span class="countdown-label">Jam</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-value" id="countMinutes">0</span>
+              <span class="countdown-label">Menit</span>
+            </div>
+            <div class="countdown-item">
+              <span class="countdown-value" id="countSeconds">0</span>
+              <span class="countdown-label">Detik</span>
+            </div>
+          </div>
+
+          <a class="add-calendar-btn"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Kirana+%26+Yoga&dates=20370602T110000Z/20370602T150000Z&details=Undangan+Pernikahan+Kirana+%26+Yoga&location=Jl.+Wildan+Sari+1+No.+11+Banjarmasin+Barat"
+            target="_blank" rel="noopener">
+            <i class='bx bx-calendar-plus'></i> Add to Calendar
+          </a>
+        </div>
+      </div>
+
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-bl" aria-hidden="true">
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-br" aria-hidden="true">
+    </section>
+
+    <!-- ======== SECTION: MAPS ======== -->
+    <section class="section" id="maps" data-nav="maps">
+      <div class="section-floral-top">
+        <img src="assets/images/floral_top_border.jpg" alt="" aria-hidden="true">
+      </div>
+
+      <div class="section-content">
+        <div class="reveal">
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.123!2d115.5904!3d-3.3568!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zM8KwMjEnMjQuNSJTIDExNcKwMzUnMjUuNCJF!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="reveal delay-200">
+          <p class="map-venue-name">Batakan Beach Club Village (Batakan Village)</p>
+          <p class="map-venue-address">Jl. Mulawarman, Manggar</p>
+        </div>
+
+        <div class="reveal delay-300">
+          <a class="map-direction-btn" href="https://maps.google.com/?q=Batakan+Beach+Club+Village+Manggar"
+            target="_blank" rel="noopener">
+            <i class='bx bx-current-location'></i> Petunjuk Ke Lokasi
+          </a>
+        </div>
+      </div>
+
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-bl" aria-hidden="true">
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-br" aria-hidden="true">
+    </section>
+
+    <!-- ======== SECTION: GALLERY ======== -->
+    <section class="section" id="gallery" data-nav="gallery">
+      <div class="section-floral-top">
+        <img src="assets/images/floral_top_border.jpg" alt="" aria-hidden="true">
+      </div>
+
+      <div class="section-content">
+        <h2 class="gallery-title reveal">Our Gallery</h2>
+
+        <div class="gallery-grid reveal delay-200" id="galleryGrid">
+          <!-- Gallery items will be generated by JS with placeholder gradients -->
+        </div>
+      </div>
+
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-bl" aria-hidden="true">
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-br" aria-hidden="true">
+    </section>
+
+    <!-- ======== SECTION: RSVP ======== -->
+    <section class="section" id="rsvp" data-nav="rsvp">
+      <div class="section-floral-top">
+        <img src="assets/images/floral_top_border.jpg" alt="" aria-hidden="true">
+      </div>
+
+      <div class="section-content">
+        <h2 class="rsvp-title reveal">RSVP</h2>
+        <p class="rsvp-subtitle reveal delay-100">Konfirmasi Kehadiran</p>
+
+        <form class="rsvp-form reveal delay-200" id="rsvpForm" onsubmit="submitRSVP(event)">
+          <div class="form-group">
+            <label for="rsvpName">Nama Lengkap</label>
+            <input type="text" id="rsvpName" placeholder="Masukkan nama Anda" required>
+          </div>
+          <div class="form-group">
+            <label for="rsvpAttend">Kehadiran</label>
+            <select id="rsvpAttend" required>
+              <option value="">— Pilih —</option>
+              <option value="hadir">Hadir</option>
+              <option value="tidak">Tidak Hadir</option>
+              <option value="ragu">Masih Ragu</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="rsvpGuests">Jumlah Tamu</label>
+            <select id="rsvpGuests">
+              <option value="1">1 Orang</option>
+              <option value="2">2 Orang</option>
+              <option value="3">3 Orang</option>
+              <option value="4">4 Orang</option>
+              <option value="5">5 Orang</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="rsvpMessage">Ucapan & Doa</label>
+            <textarea id="rsvpMessage" placeholder="Tulis ucapan dan doa untuk kedua mempelai..." rows="3"></textarea>
+          </div>
+          <button type="submit" class="rsvp-submit-btn">
+            <i class='bx bx-send'></i> Kirim Ucapan
+          </button>
+        </form>
+
+        <!-- Wishes Display -->
+        <div class="wishes-list reveal delay-400" id="wishesList"></div>
+      </div>
+
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-bl" aria-hidden="true">
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-br" aria-hidden="true">
+    </section>
+
+    <!-- ======== SECTION: GIFT (Amplop Digital) ======== -->
+    <section class="section" id="gift" data-nav="gift">
+      <div class="section-floral-top">
+        <img src="assets/images/floral_top_border.jpg" alt="" aria-hidden="true">
+      </div>
+
+      <div class="section-content">
+        <h2 class="gift-title reveal">Amplop Digital</h2>
+        <p class="gift-subtitle reveal delay-100">Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Jika
+          memberi adalah ungkapan tanda kasih, Anda dapat memberikan melalui:</p>
+
+        <div class="gift-card reveal delay-200">
+          <p class="gift-bank-name">Bank BCA</p>
+          <p class="gift-account" id="giftAccount1">1234567890</p>
+          <p class="gift-holder">Haikal Rizaldi</p>
+          <button class="gift-copy-btn" onclick="copyToClipboard('1234567890', this)">
+            <i class='bx bx-copy'></i> Salin
+          </button>
+        </div>
+
+        <div class="gift-card reveal delay-300">
+          <p class="gift-bank-name">Bank Mandiri</p>
+          <p class="gift-account" id="giftAccount2">0987654321</p>
+          <p class="gift-holder">Rifda Layna</p>
+          <button class="gift-copy-btn" onclick="copyToClipboard('0987654321', this)">
+            <i class='bx bx-copy'></i> Salin
+          </button>
+        </div>
+      </div>
+
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-bl" aria-hidden="true">
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-br" aria-hidden="true">
+    </section>
+
+    <!-- ======== SECTION: CLOSING ======== -->
+    <section class="section" id="closing" data-nav="closing">
+      <div class="section-floral-top">
+        <img src="assets/images/floral_top_border.jpg" alt="" aria-hidden="true">
+      </div>
+
+      <div class="section-content">
+        <div class="reveal">
+          <p class="closing-text">
+            Merupakan suatu kehormatan dan kebahagiaan bagi kami, apabila Bapak/Ibu/Saudara/i berkenan hadir dan
+            memberikan doa restu.
+          </p>
+        </div>
+        <div class="reveal delay-200">
+          <p class="closing-text">
+            Atas kehadiran dan doa restunya,<br>kami mengucapkan terima kasih.
+          </p>
+        </div>
+        <div class="reveal delay-300">
+          <p
+            style="font-family: var(--font-serif); font-size: 1rem; font-style: italic; color: var(--color-text-light); margin-bottom: 20px;">
+            Wassalamu'alaikum Wr Wb
+          </p>
+        </div>
+        <div class="reveal delay-400">
+          <h2 class="closing-names">Haikal & Rifda</h2>
+          <p class="closing-hashtag">#HaikalRifdaForever</p>
+        </div>
+      </div>
+
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-bl" aria-hidden="true">
+      <img src="assets/images/floral_corner_top.jpg" alt="" class="section-floral-corner-br" aria-hidden="true">
+    </section>
+
+  </div>
+
+  <!-- ======================== FLOATING ACTION BUTTONS ======================== -->
+  <div class="floating-actions" id="floatingActions" style="display: none;">
+    <button class="fab-btn" id="fabQR" title="QR Code" onclick="toggleQR()">
+      <i class='bx bx-qr'></i>
+    </button>
+    <button class="fab-btn" id="fabMusic" title="Toggle Musik" onclick="toggleMusic()">
+      <i class='bx bx-volume-full'></i>
+    </button>
+    <button class="fab-btn" id="fabAutoScroll" title="Auto Scroll" onclick="toggleAutoScroll()">
+      <i class='bx bx-play'></i>
+    </button>
+  </div>
+
+  <!-- ======================== BOTTOM NAVIGATION ======================== -->
+  <nav class="bottom-nav hidden" id="bottomNav">
+    <!-- Nav items will be dynamically generated based on visible sections -->
+  </nav>
+
+  <!-- ======================== LIGHTBOX ======================== -->
+  <div class="lightbox-overlay" id="lightboxOverlay" onclick="closeLightbox()">
+    <img src="" alt="Gallery Photo" id="lightboxImage">
+  </div>
+
+  <!-- ======================== BACKGROUND MUSIC (silent placeholder) ======================== -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/music/backsound.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- ======================== JAVASCRIPT ======================== -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
