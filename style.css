@@ -478,14 +478,75 @@ body {
    SECTION: ACARA (Event)
    ============================================= */
 .event-card {
-  margin-bottom: 30px;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(196, 162, 101, 0.2);
+  border-radius: 16px;
+  padding: 28px 20px 24px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 20px rgba(196, 162, 101, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(196, 162, 101, 0.15);
+}
+
+.event-icon-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.event-icon-wrap i {
+  font-size: 2.2rem;
+  color: var(--color-gold);
+  background: linear-gradient(135deg, rgba(196, 162, 101, 0.12), rgba(196, 162, 101, 0.04));
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(196, 162, 101, 0.2);
 }
 
 .event-title {
   font-family: var(--font-script);
   font-size: 2rem;
   color: var(--color-gold);
-  margin-bottom: 8px;
+  margin-bottom: 14px;
+}
+
+.event-info-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.event-info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  text-align: left;
+  justify-content: center;
+}
+
+.event-info-row i {
+  font-size: 1.1rem;
+  color: var(--color-gold);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.event-info-row span {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--color-text);
+  line-height: 1.6;
 }
 
 .event-detail {
@@ -494,6 +555,37 @@ body {
   font-weight: 300;
   color: var(--color-text);
   line-height: 1.8;
+}
+
+/* Event Divider */
+.event-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 6px 0;
+  position: relative;
+}
+
+.event-divider::before,
+.event-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(196, 162, 101, 0.3), transparent);
+  max-width: 80px;
+}
+
+.event-divider-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 12px;
+}
+
+.event-divider-icon i {
+  font-size: 1rem;
+  color: var(--color-gold);
+  opacity: 0.5;
 }
 
 /* Countdown */
@@ -505,32 +597,38 @@ body {
 }
 
 .countdown-item {
-  background: var(--color-gold);
+  background: linear-gradient(135deg, var(--color-gold), var(--color-gold-dark));
   color: var(--color-white);
-  border-radius: 10px;
-  padding: 12px 14px;
+  border-radius: 12px;
+  padding: 14px 14px 10px;
   min-width: 68px;
   text-align: center;
+  box-shadow: 0 4px 12px rgba(196, 162, 101, 0.3);
 }
 
 .countdown-value {
   font-family: var(--font-sans);
-  font-size: 1.4rem;
-  font-weight: 600;
+  font-size: 1.5rem;
+  font-weight: 700;
   display: block;
+  letter-spacing: -0.5px;
 }
 
 .countdown-label {
   font-family: var(--font-sans);
-  font-size: 0.7rem;
-  font-weight: 300;
-  text-transform: capitalize;
+  font-size: 0.65rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
   margin-top: 2px;
+  opacity: 0.85;
 }
 
 .add-calendar-btn {
-  display: inline-block;
-  padding: 10px 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 11px 28px;
   background: var(--color-gold);
   color: var(--color-white);
   border: none;
@@ -547,6 +645,7 @@ body {
 .add-calendar-btn:hover {
   background: var(--color-gold-dark);
   transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(196, 162, 101, 0.35);
 }
 
 /* =============================================
@@ -554,15 +653,16 @@ body {
    ============================================= */
 .map-container {
   width: 100%;
-  border-radius: 12px;
+  border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-  margin-bottom: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 18px;
+  border: 1px solid rgba(196, 162, 101, 0.15);
 }
 
 .map-container iframe {
   width: 100%;
-  height: 250px;
+  height: 260px;
   border: none;
 }
 
@@ -603,6 +703,7 @@ body {
 .map-direction-btn:hover {
   background: var(--color-gold-dark);
   transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(196, 162, 101, 0.35);
 }
 
 /* =============================================
