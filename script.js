@@ -11,13 +11,11 @@ const CONFIG = {
   // Navigation sections with icons and labels
   // The nav dynamically shows 5 items centered around current section
   allSections: [
-    { id: 'opening', label: 'Opening', icon: 'bx-home' },
     { id: 'salam', label: 'Salam', icon: 'bx-book-open' },
     { id: 'quotes', label: 'Quotes', icon: 'bx-book-content' },
     { id: 'mempelai', label: 'Mempelai', icon: 'bx-heart' },
     { id: 'acara', label: 'Acara', icon: 'bx-calendar' },
     { id: 'maps', label: 'Maps', icon: 'bx-map' },
-    { id: 'gallery', label: 'Gallery', icon: 'bx-image' },
     { id: 'rsvp', label: 'RSVP', icon: 'bx-chat' },
     { id: 'gift', label: 'Gift', icon: 'bx-gift' },
     { id: 'closing', label: 'Closing', icon: 'bx-heart' },
@@ -25,15 +23,6 @@ const CONFIG = {
   
   // Number of visible nav items
   visibleNavItems: 5,
-  
-  // Gallery placeholder colors
-  galleryColors: [
-    'linear-gradient(135deg, #b8cdd8, #d4b878)',
-    'linear-gradient(135deg, #e8ddd0, #8faab8)',
-    'linear-gradient(135deg, #c4a265, #b8cdd8)',
-    'linear-gradient(135deg, #f0ebe3, #c4a265)',
-    'linear-gradient(135deg, #8faab8, #e8ddd0)',
-  ],
   
   // Auto scroll speed (ms per pixel)
   autoScrollSpeed: 30,
@@ -51,7 +40,6 @@ let state = {
 
 // ======================== INITIALIZATION ========================
 document.addEventListener('DOMContentLoaded', () => {
-  initGallery();
   initCountdown();
   initScrollReveal();
   loadWishes();
@@ -70,7 +58,7 @@ function openInvitation() {
   document.getElementById('floatingActions').style.display = 'flex';
   
   // Build initial navigation
-  updateNavigation('opening');
+  updateNavigation('salam');
   
   // Try to play music
   playMusic();
@@ -153,7 +141,7 @@ window.addEventListener('scroll', () => {
   clearTimeout(scrollTimeout);
   scrollTimeout = setTimeout(() => {
     const sections = document.querySelectorAll('.section[data-nav]');
-    let currentId = 'opening';
+    let currentId = 'salam';
     
     sections.forEach(section => {
       const rect = section.getBoundingClientRect();
@@ -304,31 +292,6 @@ window.addEventListener('touchstart', () => {
     if (btn) btn.innerHTML = '<i class="bx bx-play"></i>';
   }
 });
-
-// ======================== GALLERY ========================
-function initGallery() {
-  const grid = document.getElementById('galleryGrid');
-  if (!grid) return;
-  
-  const galleryHTML = CONFIG.galleryColors.map((gradient, index) => `
-    <div class="gallery-item" onclick="openLightbox(${index})" style="background: ${gradient};">
-      <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.7);font-family:var(--font-serif);font-size:0.9rem;font-style:italic;">
-        Photo ${index + 1}
-      </div>
-    </div>
-  `).join('');
-  
-  grid.innerHTML = galleryHTML;
-}
-
-function openLightbox(index) {
-  // For now, with placeholder images, show nothing special
-  // When real images are added, this will display them in fullscreen
-}
-
-function closeLightbox() {
-  document.getElementById('lightboxOverlay').classList.remove('active');
-}
 
 // ======================== RSVP ========================
 function submitRSVP(e) {
